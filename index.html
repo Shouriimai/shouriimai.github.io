@@ -2,10 +2,71 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>My Site</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shouriimai Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #dbeafe, #f0f9ff);
+      color: #1e293b;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      max-width: 600px;
+      width: 100%;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      border-radius: 999px;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+    }
+  </style>
 </head>
 <body>
-  <h1>こんにちは！</h1>
-  <p>初めてのGitHubサイトです！</p>
+  <section class="hero">
+    <div class="card">
+      <h1>こんにちは！</h1>
+      <p>
+        これはGitHub Pagesで作った、はじめてのオシャレなWebサイトです。<br>
+        シンプルだけど見やすく、きれいなデザインにしてみました。
+      </p>
+      <a href="#" class="btn">もっと見る</a>
+    </div>
+  </section>
 </body>
 </html>
